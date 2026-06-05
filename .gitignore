@@ -28,3 +28,12 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+# IntelliJ
+.idea/
+*.iml
+
+# Archivos generados
+*.class
+
+# Base de datos local
+db/*.csv
