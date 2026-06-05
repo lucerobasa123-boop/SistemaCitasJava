@@ -82,4 +82,3 @@ Ingeniería Industrial y de Sistemas
 Proyecto desarrollado con fines académicos para la materia de Computación en Java.
 
 Uso libre para consulta y aprendizaje.
-Actualizar README
